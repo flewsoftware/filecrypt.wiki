@@ -1,0 +1,1 @@
+Support filecrypt by sponsoring ❤, staring 🌟, sharing 🗨, contributing 💻
