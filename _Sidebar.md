@@ -1,0 +1,1 @@
+Help Wanted on porting filecrypt to other programing languages
